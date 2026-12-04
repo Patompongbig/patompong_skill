@@ -70,11 +70,11 @@ workflow and the user's authorisation."
 
 ## Roles and models
 
-| Role | Default model | Access | Responsibility |
+| Role | Default tier | Access | Responsibility |
 | --- | --- | --- | --- |
-| Planner | opus | Writes owned files | Main session: approach, decomposition, plan |
-| Researcher | sonnet | Read-only | Maps affected code, callers, conventions and commands |
-| Design reviewer | opus | Read-only | Fresh-context check: plan ↔ contract, tests and standards |
+| Planner | Advanced | Writes owned files | Main session: approach, decomposition, plan |
+| Researcher | Standard | Read-only | Maps affected code, callers, conventions and commands |
+| Design reviewer | Advanced | Read-only | Fresh-context check: plan ↔ contract, tests and standards |
 
 Confirm models once at the start of the run per
 [agent roles](references/agent-roles.md#model-selection).

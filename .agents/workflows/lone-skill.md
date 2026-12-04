@@ -30,8 +30,8 @@ toolkit.
 ## Roles and models
 
 Main session, plus any subagents the skill itself directs (default models per
-[agent roles](references/agent-roles.md#roles)). No model prompt unless the
-user names models.
+[agent roles](references/agent-roles.md#model-selection)). Confirm explicit
+model or effort choices. Otherwise use the defaults.
 
 ## Procedure
 

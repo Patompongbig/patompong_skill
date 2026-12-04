@@ -47,11 +47,11 @@ Read-only: everything else, including feature dossiers and shared contracts.
 
 ## Roles and models
 
-| Role | Default model | Access | Responsibility |
+| Role | Default tier | Access | Responsibility |
 | --- | --- | --- | --- |
-| Author | opus | Writes owned files | Main session: elicits, drafts and maintains |
-| Researcher | sonnet | Read-only | Maps existing code and docs; studies reference codebases |
-| Design reviewer | opus | Read-only | Fresh-context consistency and coverage check before user review |
+| Author | Advanced | Writes owned files | Main session: elicits, drafts and maintains |
+| Researcher | Standard | Read-only | Maps existing code and docs; studies reference codebases |
+| Design reviewer | Advanced | Read-only | Fresh-context consistency and coverage check before user review |
 
 Confirm models once at the start of the run per
 [agent roles](references/agent-roles.md#model-selection).

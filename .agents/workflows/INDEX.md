@@ -60,8 +60,8 @@ engineering standards, glossary.
 - Refactor: small → normal mode, then "qa-verify on my changes, run tests";
   large → "development-plan, refactor <area>" → "execute". The outside-in suite
   must stay green; unit tests may be rewritten or deleted with coverage kept.
-- Models: stated in the prompt skip the per-run question, e.g. "implementer
-  sonnet, QA opus, high effort".
+- Model choices in the prompt populate the confirmation. Use the active host’s
+  model names or role defaults, such as "implementer Standard, QA Advanced".
 
 Workflows never commit. During execute, QA-passed tasks are staged: `git diff`
 is unreviewed work, `git diff --staged` is accepted work.

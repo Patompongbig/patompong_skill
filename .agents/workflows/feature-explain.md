@@ -52,14 +52,14 @@ can see when it is out of date.
 
 ## Roles and models
 
-| Role | Default model | Access | Responsibility |
+| Role | Default tier | Access | Responsibility |
 | --- | --- | --- | --- |
-| Explainer | sonnet | Writes `guide/` only | Main session: traces code and writes |
-| Researcher | sonnet | Read-only | Traces large or unfamiliar areas in parallel |
+| Explainer | Standard | Writes `guide/` only | Main session: traces code and writes |
+| Researcher | Standard | Read-only | Traces large or unfamiliar areas in parallel |
 
 Confirm models once at the start of a snapshot or refresh run per
-[agent roles](references/agent-roles.md#model-selection); explain mode uses
-defaults unless the user names models.
+[agent roles](references/agent-roles.md#model-selection). Explain mode uses
+defaults and confirms explicit model or effort choices.
 
 ## Content standard
 

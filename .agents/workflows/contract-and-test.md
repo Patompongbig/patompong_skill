@@ -73,11 +73,11 @@ Test evidence is recorded in `log.md`, not a separate verification file.
 
 ## Roles and models
 
-| Role | Default model | Access | Responsibility |
+| Role | Default tier | Access | Responsibility |
 | --- | --- | --- | --- |
-| Author | opus | Writes owned files | Main session: contract, scenarios, tests |
-| Researcher | sonnet | Read-only | Locates interfaces, producers and consumers |
-| Design reviewer | opus | Read-only | Fresh-context check: contract ↔ SRS and shared contracts, tests ↔ criteria |
+| Author | Advanced | Writes owned files | Main session: contract, scenarios, tests |
+| Researcher | Standard | Read-only | Locates interfaces, producers and consumers |
+| Design reviewer | Advanced | Read-only | Fresh-context check: contract ↔ SRS and shared contracts, tests ↔ criteria |
 
 Confirm models once at the start of the run per
 [agent roles](references/agent-roles.md#model-selection).

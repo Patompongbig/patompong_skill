@@ -50,11 +50,11 @@ after the user approves the proposed change set. Documentation outside
 
 ## Roles and models
 
-| Role | Default model | Access | Responsibility |
+| Role | Default tier | Access | Responsibility |
 | --- | --- | --- | --- |
-| Reconciler | opus | Writes per mode | Main session: analysis, change set, edits |
-| Researcher | sonnet | Read-only | Compares documented interfaces and paths with code |
-| Design reviewer | opus | Read-only | Migrate only: checks that no agreed meaning was lost or altered |
+| Reconciler | Advanced | Writes per mode | Main session: analysis, change set, edits |
+| Researcher | Standard | Read-only | Compares documented interfaces and paths with code |
+| Design reviewer | Advanced | Read-only | Migrate only: checks that no agreed meaning was lost or altered |
 
 Confirm models once at the start of the run per
 [agent roles](references/agent-roles.md#model-selection).

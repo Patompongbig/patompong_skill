@@ -29,8 +29,9 @@ changes clearly labelled as proposals.
 
 ## Roles and models
 
-Main session. Wide investigations may dispatch read-only researchers (default
-sonnet). No model prompt unless the user names models.
+Main session. Wide investigations may dispatch read-only researchers using the
+Standard default in [agent roles](references/agent-roles.md#model-selection).
+Confirm explicit model or effort choices. Otherwise use the defaults.
 
 ## Procedure
 

@@ -74,12 +74,12 @@ roadmap, `engineering.md`, agent instruction files.
 
 ## Roles and models
 
-| Role | Default model | Access | Responsibility |
+| Role | Default tier | Access | Responsibility |
 | --- | --- | --- | --- |
-| Implementer | sonnet | Writes task scope | Main session by default; subagents in orchestrator mode |
-| QA verifier | opus | Read-only, runs checks | Per-task verification via [qa-verify](qa-verify.md) |
-| QA verifiers ×2 | opus | Read-only, runs checks | Feature gate: spec axis and standards axis in parallel |
-| Researcher | sonnet | Read-only | Optional: tracing unfamiliar code before a task |
+| Implementer | Standard | Writes task scope | Main session by default; subagents in orchestrator mode |
+| QA verifier | Advanced | Read-only, runs checks | Per-task verification via [qa-verify](qa-verify.md) |
+| QA verifiers ×2 | Advanced | Read-only, runs checks | Feature gate: spec axis and standards axis in parallel |
+| Researcher | Standard | Read-only | Optional: tracing unfamiliar code before a task |
 
 Confirm models once at the start of the run per
 [agent roles](references/agent-roles.md#model-selection).
@@ -211,5 +211,5 @@ satisfied; execution never does.
   through QA until the feature gate passes."
 - "Use workflow execute, resume batch-import from where the last session stopped."
 - "Use workflow execute for export with the orchestrator option; implementer
-  sonnet, QA opus."
+  Standard, QA Advanced."
 - "Use workflow execute, status for batch-import."

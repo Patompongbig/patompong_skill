@@ -59,12 +59,12 @@ records the verdict in `log.md`.
 
 ## Roles and models
 
-| Role | Default model | Access | Responsibility |
+| Role | Default tier | Access | Responsibility |
 | --- | --- | --- | --- |
-| QA verifier | opus | Read-only; runs non-mutating checks | Task and standalone verification |
-| Spec verifier | opus | Same | Feature gate: conformance to contract and criteria |
-| Standards verifier | opus | Same | Feature gate: engineering standards and design quality |
-| Release verifier | opus | Same | Release: the phase as a whole, across features |
+| QA verifier | Advanced | Read-only; runs non-mutating checks | Task and standalone verification |
+| Spec verifier | Advanced | Same | Feature gate: conformance to contract and criteria |
+| Standards verifier | Advanced | Same | Feature gate: engineering standards and design quality |
+| Release verifier | Advanced | Same | Release: the phase as a whole, across features |
 
 When dispatched by execute, models were confirmed at the start of that run.
 When selected directly, confirm models once per

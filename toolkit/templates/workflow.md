@@ -34,9 +34,9 @@ reads but never edits.>
 
 ## Roles and models
 
-| Role | Default model | Access | Responsibility |
+| Role | Default tier | Access | Responsibility |
 | --- | --- | --- | --- |
-| <role> | <model> | <read-only / writes owned files> | <one line> |
+| <role> | <Standard or Advanced> | <read-only / writes owned files> | <one line> |
 
 Confirm models once at the start of the run per
 [agent roles](references/agent-roles.md#model-selection).

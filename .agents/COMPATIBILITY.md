@@ -52,21 +52,25 @@ The installed catalog also gives per-skill requirements and overlap.
 
 ## Agent roles and model selection
 
-Workflows name models by family; translate to the current host. Each name means
-the newest model of that family the host offers. Reasoning effort defaults to
-medium. Role defaults and the selection prompt are defined in
-[agent roles](workflows/references/agent-roles.md#model-selection).
+Standard and Advanced are workflow defaults for the active host. They describe
+the role's workload. The host's account, workspace and client determine which
+models can actually be selected. Explicit model choices follow the
+[shared selection rules](workflows/references/agent-roles.md#model-selection).
 
-| Family | Claude Code | ChatGPT / Codex | Gemini |
+| Default | Codex / ChatGPT Work | Google Gemini hosts | Claude Code |
 | --- | --- | --- | --- |
-| haiku | haiku | Luna | — (use Hydrogen) |
-| sonnet | sonnet | Terra | Hydrogen |
-| opus | opus | Sol | Argon |
-| fable | fable | Astra | Carbon |
+| Standard — implementation, research and explanation | GPT Sol series | Gemini 4 Hydrogen | Claude Sonnet series (`sonnet`) |
+| Advanced — planning, document authoring and verification | GPT Sol series | Gemini 4 Neon | Claude Opus series (`opus`) |
 
-Setting a subagent's model uses the host's own mechanism (for example, the
-`model` option on Claude Code subagents, or a custom agent definition in Codex).
-Where a host cannot set it, workflows report that once and use the session model.
+Use the available version or alias from the host's model selector. A user can
+choose any supported model, including models outside these defaults. If a
+default is unavailable, propose an available native model suited to the role.
+If the host offers no model selection, show the session model. Confirm the
+proposed model before use when the workflow requires model confirmation.
+
+Resolve per-subagent models through the host's supported mechanism when it
+offers one. Report when the host uses its own default or inherits the session
+model. [Codex model availability](https://help.openai.com/en/articles/20001275-chatgpt-work-and-codex) · [Gemini model selection in Antigravity](https://antigravity.google/docs/models) · [Claude Code model configuration](https://code.claude.com/docs/en/model-config)
 
 ## Subagents and execution
 

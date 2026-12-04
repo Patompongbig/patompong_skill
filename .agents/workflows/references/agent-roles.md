@@ -20,38 +20,45 @@ serially in the main session, as a distinct pass, and label the result
 
 ## Roles
 
-| Role | Default model | Access | Responsibility |
+| Role | Default tier | Access | Responsibility |
 | --- | --- | --- | --- |
-| **Researcher** | sonnet | Read-only | Wide reading of code, docs, logs or reference codebases; returns a condensed answer with paths |
-| **Author** | opus | Writes the stage's owned files | Requirements, contracts, tests and plans; usually the main session |
-| **Design reviewer** | opus | Read-only | Fresh-context check of a draft artifact against its upstream sources before user review |
-| **Implementer** | sonnet | Writes code within task scope | Implements one task to Green against the plan, contract and engineering standards |
-| **QA verifier** | opus | Read-only; may run checks | Independently re-runs checks and reviews the task diff; returns a verdict |
-| **Explainer** | sonnet | Writes `guide/` only | Produces on-demand implementation explanations |
+| **Researcher** | Standard | Read-only | Wide reading of code, docs, logs or reference codebases; returns a condensed answer with paths |
+| **Author** | Advanced | Writes the stage's owned files | Requirements, contracts, tests and plans; usually the main session |
+| **Design reviewer** | Advanced | Read-only | Fresh-context check of a draft artifact against its upstream sources before user review |
+| **Implementer** | Standard | Writes code within task scope | Implements one task to Green against the plan, contract and engineering standards |
+| **QA verifier** | Advanced | Read-only; may run checks | Independently re-runs checks and reviews the task diff; returns a verdict |
+| **Explainer** | Standard | Writes `guide/` only | Produces on-demand implementation explanations |
 
 Roles keep their boundaries: an implementer does not reinterpret requirements, a
 reviewer does not rewrite code, a researcher does not decide.
 
 ## Model selection
 
-At the **start of each workflow run**, ask once, in a single prompt, which model
-each role used by that run should take. Offer, per role:
+At the **start of each workflow run**, resolve each role's Standard or Advanced
+default for the active host using the
+[compatibility table](../../COMPATIBILITY.md#agent-roles-and-model-selection).
+Show the proposed model and reasoning effort for each role in a single prompt.
+Ask the user to confirm or change the choices before starting the run. Use the
+exact model name when the host exposes it. If availability is unclear, show
+the session model and accept any model name the host supports.
 
-`Default (<role default>) · haiku · sonnet · opus · fable`
-
-- Each name means the newest model of that family available on the host.
-- Translate names to the current host's model names using the
-  [compatibility table](../../COMPATIBILITY.md#agent-roles-and-model-selection).
-- Reasoning effort is **medium** unless the user specifies otherwise.
-- Choices persist for the rest of the run and across follow-ups until changed.
-- Skip the prompt when the invocation already states the models.
+- Explicit model choices take precedence. Use the model name or alias the host
+  accepts. If a requested model is unavailable, explain and offer an available
+  option from the same host. Never infer an equivalent from another provider.
+- Reasoning effort is **medium** on hosts and models that expose it, unless the
+  user specifies otherwise.
+- Include models named in the invocation in the confirmation. Keep confirmed
+  choices across follow-ups in the same run. Ask for confirmation again only
+  for a changed model or effort, including a proposed fallback.
 - Chat-only workflows (ask-answer, interview, lone-skill) and feature-explain's
-  explain mode skip the prompt and use defaults unless the user names models.
-- The main session cannot change its own model. If the user picks a different
-  model for a main-session role, say so and suggest switching the session model;
-  continue with the current one if they prefer.
-- If the host cannot set a subagent's model, report that once and use the
-  session model.
+  explain mode use defaults without a prompt unless the user selects a model
+  or reasoning effort. Confirm that selection before applying it.
+- For a main-session role, keep the current model. If the user picks a different
+  model, explain how to select it in the host and continue with the current
+  model if they prefer.
+- If the host cannot set a subagent's model, disclose the actual host default
+  or inherited session model when known. Include that fallback in confirmation
+  whenever model confirmation applies.
 
 ## Writing a brief
 
