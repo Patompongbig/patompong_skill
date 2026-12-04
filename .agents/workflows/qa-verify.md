@@ -114,6 +114,10 @@ rubric. Ponytail-review's plain-language style applies to finding text.
    Read beyond the diff: callers of every changed symbol, the functions it
    calls, the tests around it. A changed signature or behaviour is checked
    against every caller. Judge scale against the load the requirements state.
+   Check whether the change leaves a superseded path or duplicates a rule
+   that should have one owner. For added unprotected tests, check what
+   behavior, failure mode or integration boundary each covers beyond the
+   existing suite. Apply the existing evidence and severity rules.
 
 5. **Rank and cap.** Keep only findings with a concrete failing case or a
    clearly cited standard. Classify BLOCKER or MAJOR; drop the rest or keep up

@@ -128,6 +128,10 @@ agent roles.
    `state.json`. On resume, reconcile state with the current code and log;
    never treat an old pass as current evidence after code or environment
    changed. Read the task's interfaces, linked criteria, tests and checks.
+   If the task extends or replaces existing behavior, identify its current
+   owner before writing. Reuse that path where it fits and remove superseded
+   code within task scope once its callers are accounted for. Record why
+   both paths are needed when they must coexist.
    *Exit:* one task in progress, with its criteria and file scope known.
 
 3. **Implement to Green.** Work inside-out against the outside-in suite: for
