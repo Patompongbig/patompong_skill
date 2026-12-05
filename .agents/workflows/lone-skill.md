@@ -35,8 +35,9 @@ model or effort choices. Otherwise use the defaults.
 
 ## Procedure
 
-1. **Resolve the skill.** Read its manifest directly: personal skills at
-   `skills/<name>/SKILL.md`, imported skills at `skills/<author>/<name>/SKILL.md`.
+1. **Resolve the skill.** An author-qualified name maps to
+   `skills/<author>/<name>/SKILL.md`. For an unqualified personal name, look in
+   `skills/patompong/<name>/` and the existing flat `skills/<name>/`.
    Read the [catalog](../CATALOG.md) only to look up a catalog ID or when the
    user asks for help choosing. Ask when a name is genuinely ambiguous.
 2. **Follow the skill** and the dependencies and references it needs.

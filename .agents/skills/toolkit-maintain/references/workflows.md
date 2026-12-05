@@ -14,7 +14,8 @@
    all entry paths exist and the sequence produces the requested deliverable.
 
 Example: "Use toolkit-maintain to create design-review combining
-mattpocock/codebase-design and review-change; finish with written recommendations."
+mattpocock/codebase-design and mattpocock/code-review. Finish with written
+recommendations."
 
 Complete when the editable file/menu entry exist, paths validate, and invocation
 is explained. Creating a workflow does not execute it or change the session's

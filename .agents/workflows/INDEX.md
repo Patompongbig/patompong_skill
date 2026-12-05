@@ -34,10 +34,15 @@ interview        combine with any writing stage for structured clarification
 ask-answer       read-only, never combined with writing
 ```
 
-Each stage stops for the user's confirmation; accepting one does not start the
-next. Shared rules are in [references/](references/): development handoff,
-document model (project layout under `patompong-docs/`), agent roles and models,
-engineering standards, glossary.
+By default, each development stage stops for user confirmation. The explicit
+[chain mode](references/development-handoff.md#autonomy) can carry an accepted
+plan into execution once its design review passes and open decisions are resolved.
+
+Shared rules live in [development handoff](references/development-handoff.md),
+[document model](references/document-model.md),
+[agent roles](references/agent-roles.md),
+[engineering standards](references/engineering-standards.md), and the
+[glossary](references/glossary.md).
 
 ## Common prompts
 

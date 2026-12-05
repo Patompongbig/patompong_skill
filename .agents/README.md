@@ -1,8 +1,8 @@
 # Patompong agent toolkit
 
-Opt-in workflows and skills for coding agents (Claude Code, Codex, Gemini). Copy
-this whole `.agents` folder into a project. Nothing here is active until the user
-selects it.
+Opt-in workflows and skills for coding agents. Copy this `.agents/` folder into
+a project. Direct file selection is the portable route. Native discovery and
+tool support depend on the host, as described in [compatibility](COMPATIBILITY.md).
 
 ## For agents
 
@@ -12,7 +12,7 @@ the user explicitly selects a workflow or skill. When they do:
 | User says | Read |
 | --- | --- |
 | "Use workflow `<name>`" | `workflows/<name>.md`, then only what it links, when needed |
-| "Use skill `<author>/<name>`" or "lone-skill …" | `skills/<author>/<name>/SKILL.md` (personal skills: `skills/<name>/SKILL.md`) |
+| "Use skill `<author>/<name>`" or "lone-skill …" | `skills/<author>/<name>/SKILL.md` (for flat skills, use `skills/<name>/SKILL.md`) |
 | A catalog ID such as `M23`, or "help me pick a skill" | The matching entry in [CATALOG.md](CATALOG.md) |
 | "What workflows are there?" | [workflows/INDEX.md](workflows/INDEX.md) |
 
@@ -25,10 +25,10 @@ permissions beyond the host's.
 
 ```text
 .agents/
-  README.md          this file — the only entry point
+  README.md          setup and selection rules
   workflows/         INDEX.md (menu) · one file per workflow · references/ (shared rules)
-  skills/            personal skills, plus mattpocock/, obra/, ponytail/ collections
-  CATALOG.md         every skill: purpose, needs, overlap — read on demand
+  skills/            personal skills and author collections
+  CATALOG.md         skill index with links to collection selection notes
   COMPATIBILITY.md   host requirements and model-name mapping per host
 ```
 

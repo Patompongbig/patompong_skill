@@ -22,8 +22,11 @@ For creation and updates:
 3. Include an example invocation, exclusions that prevent likely misrouting, and
    a clear completion condition. Inspect any executable resource before running it.
 4. Keep catalog, relevant docs, and the changelog (`toolkit/CHANGELOG.md` in the
-   source repository) consistent. Run `python toolkit/scripts/validate.py` when Python is available; otherwise
-   inspect metadata, names, links, file states, and portability manually and say so.
+   source repository) consistent. For authoring conventions and templates, see
+   `toolkit/README.md` in the source repository. Run the source repository's
+   `python toolkit/scripts/validate.py` when available. For a copy, use its
+   `--agents` option or inspect metadata, names, links, file states, and
+   portability manually if the source checkout is unavailable.
 5. Compare one intended trigger and one unrelated request against the description.
    Label this a static review unless actual host behavior was tested. Run changed
    scripts with meaningful cases and report observed results and limitations.
@@ -39,7 +42,7 @@ Reverse both changes to re-enable; use a fresh session after disabling. For remo
 confirm the precise skill folder, remove its row and obsolete references, and
 record the change. Do not remove unrelated same-name skills from other locations.
 
-Example: `$toolkit-maintain Disable review-change and validate the toolkit.`
+Example: `$toolkit-maintain Validate the catalog and check for missing skill files.`
 
 Evaluation example: `$toolkit-maintain Find and evaluate a few third-party skills
 for writing technical documentation. Read their instructions and recommend which
@@ -53,5 +56,5 @@ and the outcome plus any activation/restart requirement is explained.
 
 When the user assigns workflow creation or editing, read
 [workflow composition](references/workflows.md) and the specifically named skills.
-Existing personal skills stay flat; outside imports use
-`skills/<author>/<skill>/SKILL.md`. Preserve author grouping when importing.
+New personal skills go in `skills/patompong/<skill>/`. Keep existing flat
+personal skill paths valid. Group imports under `skills/<author>/<skill>/`.

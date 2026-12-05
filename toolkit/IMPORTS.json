@@ -1172,7 +1172,7 @@
           "path": "skills/ponytail/ponytail/agents/openai.yaml",
           "source_path": null,
           "upstream_sha256": "427d457b0848576e81ca0c7df9ad890766a767f18e7248239f1e9713074a376d",
-          "installed_sha256": "427d457b0848576e81ca0c7df9ad890766a767f18e7248239f1e9713074a376d"
+          "installed_sha256": "15ce0afcef16baac4c76736b433d967324c3b970d7fb7f3c02edbc85a3679439"
         },
         {
           "path": "skills/ponytail/ponytail/SKILL.md",
@@ -1202,7 +1202,7 @@
           "path": "skills/ponytail/ponytail-review/agents/openai.yaml",
           "source_path": null,
           "upstream_sha256": "1742dc50ec5ba5d6be99bfc66389bd1339f3444dc3319cde4a310e6dfb35f15f",
-          "installed_sha256": "1742dc50ec5ba5d6be99bfc66389bd1339f3444dc3319cde4a310e6dfb35f15f"
+          "installed_sha256": "1d8c864085bba7d455225b76c8183bbdc3c7096d247d3b27966161e74ef18eff"
         },
         {
           "path": "skills/ponytail/ponytail-review/SKILL.md",
@@ -1232,7 +1232,7 @@
           "path": "skills/ponytail/ponytail-audit/agents/openai.yaml",
           "source_path": null,
           "upstream_sha256": "66cc6397e6d41108af26d9efc580c91e187878f7380ff93267dc9550fa65813c",
-          "installed_sha256": "66cc6397e6d41108af26d9efc580c91e187878f7380ff93267dc9550fa65813c"
+          "installed_sha256": "e4c9eb4b4f48a50bbadad3379e486d6428f28456e05227f73c5a1f6155aa4164"
         },
         {
           "path": "skills/ponytail/ponytail-audit/SKILL.md",
@@ -1262,7 +1262,7 @@
           "path": "skills/ponytail/ponytail-debt/agents/openai.yaml",
           "source_path": null,
           "upstream_sha256": "8db5d4de88347832d8fe03d4b5b1f6648c2800393fa8c376d76d8369451afdee",
-          "installed_sha256": "8db5d4de88347832d8fe03d4b5b1f6648c2800393fa8c376d76d8369451afdee"
+          "installed_sha256": "1fa5d09f4c304d347a8ac2bebbc0786ecf983cc9a097b72045f88b054c8c3bb8"
         },
         {
           "path": "skills/ponytail/ponytail-debt/SKILL.md",
@@ -1292,7 +1292,7 @@
           "path": "skills/ponytail/ponytail-gain/agents/openai.yaml",
           "source_path": null,
           "upstream_sha256": "5c4329a594589c2682612ef26358b52c6471770ec2a16c1c0d3775d92b36373c",
-          "installed_sha256": "5c4329a594589c2682612ef26358b52c6471770ec2a16c1c0d3775d92b36373c"
+          "installed_sha256": "d51d7d64df32e3e8277ee8c47714e964a9efac51a6527014a3735cd90b33a387"
         },
         {
           "path": "skills/ponytail/ponytail-gain/benchmark-report.txt",
@@ -1334,7 +1334,7 @@
           "path": "skills/ponytail/ponytail-help/agents/openai.yaml",
           "source_path": null,
           "upstream_sha256": "d5ad8da99d88e82a44967e583b47a13acc1840ce25184d32935ee8bc41538974",
-          "installed_sha256": "d5ad8da99d88e82a44967e583b47a13acc1840ce25184d32935ee8bc41538974"
+          "installed_sha256": "4dcafb9be9a444b86bab69557a00f612344b989435b17c015edca01ec6656139"
         },
         {
           "path": "skills/ponytail/ponytail-help/SKILL.md",
@@ -1363,7 +1363,7 @@
           "path": "skills/obra/brainstorming/agents/openai.yaml",
           "source_path": null,
           "upstream_sha256": "bc88124447c4af0119ff4040aa05214a26abd9bcfec0589dac8b267a71703f8c",
-          "installed_sha256": "bc88124447c4af0119ff4040aa05214a26abd9bcfec0589dac8b267a71703f8c"
+          "installed_sha256": "3a4831a6e97e0280efbe8961de01ce54a2bdb2de8f76b3ef72977a0cadd45f0c"
         },
         {
           "path": "skills/obra/brainstorming/builder-check-prompt.md",
@@ -1420,7 +1420,7 @@
           "path": "skills/obra/brainstorming/visual-companion.md",
           "source_path": "skills/brainstorming/visual-companion.md",
           "upstream_sha256": "6ffcb038b53254bd31debaa15e12dcd4ff24bd63d690e0b644ac6396701cf2e2",
-          "installed_sha256": "502523b31ab8111f745f750623f0be420276f5e70723c8b255503b266b7eb6ce"
+          "installed_sha256": "8405639923e62a0d67c1470f771f397c2a277e507c4f088e5e75f54594493dca"
         }
       ]
     },
@@ -1442,7 +1442,7 @@
           "path": "skills/obra/diagnosing-superpowers/agents/openai.yaml",
           "source_path": null,
           "upstream_sha256": "8fdffe76bd4cd768fb498fa98af8f29f06fd0b37a0630b35f7f7eb49e1da672d",
-          "installed_sha256": "8fdffe76bd4cd768fb498fa98af8f29f06fd0b37a0630b35f7f7eb49e1da672d"
+          "installed_sha256": "51996541e6d32ce7fb5725bbd7e901209d99dd8c42f15c11bacc020fbf0c36a7"
         },
         {
           "path": "skills/obra/diagnosing-superpowers/prompts/analyst-common.md",
@@ -1584,7 +1584,7 @@
           "path": "skills/obra/dispatching-parallel-agents/agents/openai.yaml",
           "source_path": null,
           "upstream_sha256": "83e974fca8abb41ee7e5a84d57cc94d6548be124d3889ed63a74059e981fa485",
-          "installed_sha256": "83e974fca8abb41ee7e5a84d57cc94d6548be124d3889ed63a74059e981fa485"
+          "installed_sha256": "436a65aa71cd3a790cf75cceeb76b82a60c5046a088e7758831ab3b9f8303db3"
         },
         {
           "path": "skills/obra/dispatching-parallel-agents/SKILL.md",
@@ -1612,7 +1612,7 @@
           "path": "skills/obra/executing-plans/agents/openai.yaml",
           "source_path": null,
           "upstream_sha256": "1644b4eb5cf9472d6cb6965a4260f08b0f8306f0670180f9f890931e859ee72c",
-          "installed_sha256": "1644b4eb5cf9472d6cb6965a4260f08b0f8306f0670180f9f890931e859ee72c"
+          "installed_sha256": "dd7d1b580b989721db091684bd2b0236668cb70f5932afe713b6f1ece38de4de"
         },
         {
           "path": "skills/obra/executing-plans/scripts/task-done",
@@ -1652,7 +1652,7 @@
           "path": "skills/obra/finishing-a-development-branch/agents/openai.yaml",
           "source_path": null,
           "upstream_sha256": "78baa050ee81bbcd6dd3d1857e9ef1eb535c65548d0d4e91631a30218f029524",
-          "installed_sha256": "78baa050ee81bbcd6dd3d1857e9ef1eb535c65548d0d4e91631a30218f029524"
+          "installed_sha256": "f24291822b7a137ee56fa533501456e0b655abc66f0ba1fc257819d467e6aaae"
         },
         {
           "path": "skills/obra/finishing-a-development-branch/SKILL.md",
@@ -1680,7 +1680,7 @@
           "path": "skills/obra/receiving-code-review/agents/openai.yaml",
           "source_path": null,
           "upstream_sha256": "d2b2f7c96603fec2148407e26c960c2b79ae36c2539f2a99ee48bdb007752525",
-          "installed_sha256": "d2b2f7c96603fec2148407e26c960c2b79ae36c2539f2a99ee48bdb007752525"
+          "installed_sha256": "c9d3a62e0b2f49a2ef00eaaa17136011ff049bd9ad92f55d512f84c358418c6e"
         },
         {
           "path": "skills/obra/receiving-code-review/SKILL.md",
@@ -1708,7 +1708,7 @@
           "path": "skills/obra/requesting-code-review/agents/openai.yaml",
           "source_path": null,
           "upstream_sha256": "a7df18111147e5967dab564c0b4cd953223a5e518ecfc3bfba527fbec2cd953b",
-          "installed_sha256": "a7df18111147e5967dab564c0b4cd953223a5e518ecfc3bfba527fbec2cd953b"
+          "installed_sha256": "d7abd9a32bbb44ca2332782d7d2af27b56ee32499de3f7647f442b324773e37c"
         },
         {
           "path": "skills/obra/requesting-code-review/code-reviewer.md",
@@ -1742,7 +1742,7 @@
           "path": "skills/obra/subagent-driven-development/agents/openai.yaml",
           "source_path": null,
           "upstream_sha256": "f5ec0078d3dd5379ef9dd06764b27e2e978a610285b560dc6cabf427c919cec4",
-          "installed_sha256": "f5ec0078d3dd5379ef9dd06764b27e2e978a610285b560dc6cabf427c919cec4"
+          "installed_sha256": "858515c17c403b083861e41c87b991e9306352e7b14ade18facd8d70fc0d2551"
         },
         {
           "path": "skills/obra/subagent-driven-development/implementer-prompt.md",
@@ -1810,7 +1810,7 @@
           "path": "skills/obra/systematic-debugging/agents/openai.yaml",
           "source_path": null,
           "upstream_sha256": "fce1c4e00d20d4b00186126a1b4d383bd863cb49c1e86ef219d7872bfef9db44",
-          "installed_sha256": "fce1c4e00d20d4b00186126a1b4d383bd863cb49c1e86ef219d7872bfef9db44"
+          "installed_sha256": "9195985d91436b55b692a491978dc3a66afa3ee85b6195d4ccdd5cdca164275d"
         },
         {
           "path": "skills/obra/systematic-debugging/condition-based-waiting-example.ts",
@@ -1898,7 +1898,7 @@
           "path": "skills/obra/test-driven-development/agents/openai.yaml",
           "source_path": null,
           "upstream_sha256": "18c3e0009a5c823224169611f3a4f84c9f71e8383d4323370f23147ec150e6f0",
-          "installed_sha256": "18c3e0009a5c823224169611f3a4f84c9f71e8383d4323370f23147ec150e6f0"
+          "installed_sha256": "dfd9e687b7665b8da844b7b5fd0807eaa8807bdedeb9967a15826d93a498a5ff"
         },
         {
           "path": "skills/obra/test-driven-development/SKILL.md",
@@ -1932,7 +1932,7 @@
           "path": "skills/obra/using-git-worktrees/agents/openai.yaml",
           "source_path": null,
           "upstream_sha256": "1a3173e21cd417841a75fb5b370d258f2f30f2ee0d9046031e1734cb3944ea01",
-          "installed_sha256": "1a3173e21cd417841a75fb5b370d258f2f30f2ee0d9046031e1734cb3944ea01"
+          "installed_sha256": "a81433530345e9f3d57f6be3688d02eca55d5296205bb3c2ce6e6b6096c2d870"
         },
         {
           "path": "skills/obra/using-git-worktrees/SKILL.md",
@@ -1962,7 +1962,7 @@
           "path": "skills/obra/using-superpowers/agents/openai.yaml",
           "source_path": null,
           "upstream_sha256": "20a36b85add5673aa053852cf1f6cfe72c3796da1f1fe76ecad2b173642a6ced",
-          "installed_sha256": "20a36b85add5673aa053852cf1f6cfe72c3796da1f1fe76ecad2b173642a6ced"
+          "installed_sha256": "e4cf363cbc6669f99901fd3eda69b099604539d90bf6bbd725406728f95cc845"
         },
         {
           "path": "skills/obra/using-superpowers/references/antigravity-tools.md",
@@ -2032,7 +2032,7 @@
           "path": "skills/obra/verification-before-completion/agents/openai.yaml",
           "source_path": null,
           "upstream_sha256": "224a8a83243f05d4c67840afa4b7e971178fe8c8f2bdb7c67ac23edaf2e27d9b",
-          "installed_sha256": "224a8a83243f05d4c67840afa4b7e971178fe8c8f2bdb7c67ac23edaf2e27d9b"
+          "installed_sha256": "ea91e0e27635ec68013a5cfa544fabd4083c273028697919003f09d0851d1b9c"
         },
         {
           "path": "skills/obra/verification-before-completion/SKILL.md",
@@ -2060,7 +2060,7 @@
           "path": "skills/obra/writing-plans/agents/openai.yaml",
           "source_path": null,
           "upstream_sha256": "1234fd7dc933067b768a4e9b111c48594b77d7ab406b727037b392f13376bdfc",
-          "installed_sha256": "1234fd7dc933067b768a4e9b111c48594b77d7ab406b727037b392f13376bdfc"
+          "installed_sha256": "d7f400b8f9b6aebe4ce06d61bb9070ed8c4c8432796160b7942f893037b72d6e"
         },
         {
           "path": "skills/obra/writing-plans/SKILL.md",
@@ -2089,7 +2089,7 @@
           "path": "skills/obra/writing-skills/agents/openai.yaml",
           "source_path": null,
           "upstream_sha256": "3eb96ab1b7d4343b8e8efc2f37b451bd4ceae41720433cf1544e15490f039d55",
-          "installed_sha256": "3eb96ab1b7d4343b8e8efc2f37b451bd4ceae41720433cf1544e15490f039d55"
+          "installed_sha256": "c7bbbbdb15dc212b97716cb7bfd71122bfb81a873cf92829a71b536f0639e455"
         },
         {
           "path": "skills/obra/writing-skills/anthropic-best-practices.md",
@@ -2131,7 +2131,7 @@
           "path": "skills/obra/writing-skills/testing-skills-with-subagents.md",
           "source_path": "skills/writing-skills/testing-skills-with-subagents.md",
           "upstream_sha256": "c711346852c911b24a84aa161e0cff06a4cd7f4e2fa9e9c0a266cead5afcbade",
-          "installed_sha256": "6a7204f2d3445e811bf2a3508c8836056477316cc24e33b0fc0279cd3bf20486"
+          "installed_sha256": "69e3148bb37ec8423dfed52665ba64526fe1ed9be011dbb8f500dfba9c0f5004"
         }
       ]
     },

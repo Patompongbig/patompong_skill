@@ -1,22 +1,18 @@
 # <workflow-name> workflow
 
-> <One sentence: the repeatable outcome this workflow produces.>
+> <One sentence describing the outcome.>
 
-Shared rules: [development handoff](references/development-handoff.md) ·
-[document model](references/document-model.md) ·
-[agent roles](references/agent-roles.md)
-Read a reference only when a step needs it.
+<!-- Keep the applicable sections in this order. Link shared rules where needed. -->
 
 ## Purpose
 
-<What problem this stage solves, where it sits in the pipeline, and what it
-deliberately does not do. Two to five sentences.>
+<Where this workflow fits and when to select it. Add context beyond the summary.>
 
 ## Modes
 
 | Mode | Use when | Writes | Ends with |
 | --- | --- | --- | --- |
-| review | <trigger> | Nothing; findings in chat | <exit artifact> |
+| review | <trigger> | Chat findings | <exit condition> |
 | create | <trigger> | <owned files> | <exit artifact> |
 | update | <trigger> | <owned files> | <exit artifact> |
 
@@ -29,8 +25,8 @@ input blocks the stage and which only limits it.>
 
 ## Outputs
 
-<Owned files this workflow may write (target-project-relative), and inputs it
-reads but never edits.>
+<Artifacts, their paths relative to the target project, and which files this
+workflow owns.>
 
 ## Roles and models
 
@@ -38,8 +34,16 @@ reads but never edits.>
 | --- | --- | --- | --- |
 | <role> | <Standard or Advanced> | <read-only / writes owned files> | <one line> |
 
-Confirm models once at the start of the run per
-[agent roles](references/agent-roles.md#model-selection).
+<Link the shared [model-selection rules](references/agent-roles.md#model-selection)
+when this workflow uses them.>
+
+## Skills
+
+<Link each skill used by this workflow and say when to load it.>
+
+## Content standard
+
+<Describe output requirements or link to a longer schema if this workflow needs one.>
 
 ## Procedure
 
@@ -54,8 +58,7 @@ Confirm models once at the start of the run per
 
 ## Boundaries
 
-<Only rules specific to this stage. Shared rules live in the references above
-and are linked, never restated.>
+<Scope, write access and actions specific to this workflow.>
 
 ## Done when
 

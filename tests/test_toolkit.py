@@ -8,11 +8,13 @@ import tempfile
 import unittest
 from pathlib import Path
 
-SOURCE = Path(__file__).resolve().parents[1] / ".agents"
+REPO = Path(__file__).resolve().parents[1]
+SOURCE = REPO / ".agents"
+SCRIPTS = REPO / "toolkit" / "scripts"
 
 
 def load_module(name, filename):
-    spec = importlib.util.spec_from_file_location(name, SOURCE / "scripts" / filename)
+    spec = importlib.util.spec_from_file_location(name, SCRIPTS / filename)
     module = importlib.util.module_from_spec(spec)
     spec.loader.exec_module(module)
     return module
@@ -29,6 +31,7 @@ class ToolkitTests(unittest.TestCase):
         self.project.mkdir()
         self.root = self.project / ".agents"
         shutil.copytree(SOURCE, self.root)
+        self.enabled_count = len(list((self.root / "skills").rglob("SKILL.md")))
 
     def tearDown(self):
         # The recursive cleanup is confined to the TemporaryDirectory we created.
@@ -52,10 +55,13 @@ class ToolkitTests(unittest.TestCase):
         activator.activate(self.project, self.root)
         self.assertEqual(activated, guidance.read_bytes())
 
-    def test_copied_cli_works_from_unrelated_working_directory(self):
-        for script, extra in (("activate.py", []), ("validate.py", [])):
+    def test_source_cli_works_on_copy_from_unrelated_working_directory(self):
+        for script, extra in (
+            ("activate.py", []),
+            ("validate.py", ["--agents", str(self.root)]),
+        ):
             result = subprocess.run(
-                [sys.executable, "-B", str(self.root / "scripts" / script),
+                [sys.executable, "-B", str(SCRIPTS / script),
                  "--project-root", str(self.project)] + extra,
                 cwd=self.temp.name, capture_output=True, text=True,
             )
@@ -81,24 +87,26 @@ class ToolkitTests(unittest.TestCase):
         self.assertEqual(before, target.read_bytes())
         target.write_text("", encoding="utf-8")
         activator.activate(self.project, self.root)
-        target.write_text(target.read_text(encoding="utf-8").replace("Personal toolkit defaults", "Changed defaults"), encoding="utf-8")
+        section = target.read_text(encoding="utf-8")
+        target.write_text(section.replace("## Agent toolkit (opt-in)", "## Changed defaults"),
+                          encoding="utf-8")
         before = target.read_bytes()
         with self.assertRaises(ValueError):
             activator.activate(self.project, self.root)
         self.assertEqual(before, target.read_bytes())
 
     def test_disable_enable_and_catalog_state(self):
-        manifest = self.root / "skills" / "review-change" / "SKILL.md"
+        manifest = self.root / "skills" / "toolkit-maintain" / "SKILL.md"
         disabled = manifest.with_name("SKILL.md.disabled")
         manifest.rename(disabled)
         self.assert_error("Catalog/manifest mismatch")
         catalog = self.root / "CATALOG.md"
         original = catalog.read_text(encoding="utf-8")
-        updated = original.replace("skills/review-change/SKILL.md)", "skills/review-change/SKILL.md.disabled)")
-        updated = "\n".join(line.replace("| enabled |", "| disabled |") if "[review-change]" in line else line for line in updated.splitlines()) + "\n"
+        updated = original.replace("skills/toolkit-maintain/SKILL.md)", "skills/toolkit-maintain/SKILL.md.disabled)")
+        updated = "\n".join(line.replace("| enabled |", "| disabled |") if "[toolkit-maintain]" in line else line for line in updated.splitlines()) + "\n"
         catalog.write_text(updated, encoding="utf-8")
         self.assertFalse(manifest.exists())
-        self.assertEqual(2, len(list((self.root / "skills").rglob("SKILL.md"))))
+        self.assertEqual(self.enabled_count - 1, len(list((self.root / "skills").rglob("SKILL.md"))))
         self.assertEqual([], self.errors())
         disabled.rename(manifest)
         catalog.write_text(original, encoding="utf-8")
@@ -108,7 +116,7 @@ class ToolkitTests(unittest.TestCase):
         catalog = self.root / "CATALOG.md"
         catalog.write_text(catalog.read_text(encoding="utf-8").replace("| enabled |", "| disabled |"), encoding="utf-8")
         self.assert_error("Catalog/manifest mismatch")
-        self.assertEqual(3, len(list((self.root / "skills").rglob("SKILL.md"))))
+        self.assertEqual(self.enabled_count, len(list((self.root / "skills").rglob("SKILL.md"))))
 
     def test_broken_and_escaping_links(self):
         readme = self.root / "README.md"
@@ -118,18 +126,18 @@ class ToolkitTests(unittest.TestCase):
         self.assert_error("Link leaves toolkit")
 
     def test_missing_metadata(self):
-        manifest = self.root / "skills" / "diagnose-bug" / "SKILL.md"
-        manifest.write_text("---\nname: diagnose-bug\n---\nInstructions", encoding="utf-8")
+        manifest = self.root / "skills" / "toolkit-maintain" / "SKILL.md"
+        manifest.write_text("---\nname: toolkit-maintain\n---\nInstructions", encoding="utf-8")
         self.assert_error("Expected exactly one description")
 
     def test_duplicate_skill_names(self):
         copy = self.root / "skills" / "duplicate"
-        shutil.copytree(self.root / "skills" / "diagnose-bug", copy)
+        shutil.copytree(self.root / "skills" / "toolkit-maintain", copy)
         self.assert_error("Duplicate skill name")
 
     def test_missing_skill_manifest(self):
         (self.root / "skills" / "empty-skill").mkdir()
-        self.assert_error("Missing skill manifest")
+        self.assert_error("Empty author group")
 
     def test_machine_path_and_private_key_detection(self):
         note = self.root / "bad-example.txt"

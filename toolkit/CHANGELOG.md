@@ -1,5 +1,17 @@
 # Toolkit changes
 
+- 2026-12-06: Removed the unused personal skills `diagnose-bug`,
+  `patompong/market-research`, and `review-change` from the active toolkit and
+  catalog. Packaging tests now use `toolkit-maintain`.
+
+- 2026-12-06: Standardized authoring for the portable toolkit. Added a personal
+  skill template and aligned the workflow template with the sections in use.
+  The catalog keeps its existing skill rows and IDs and links to collection
+  selection notes for expanded examples and comparisons. New personal skills
+  use `skills/patompong/<name>/`, and existing selectors keep their paths.
+  Repaired relocated-script packaging tests and updated 23 installed checksums
+  after confirming each mismatch was solely CRLF to LF normalization.
+
 - 2026-11-19: Added personal `patompong/market-research` (Stage 2: cited
   "02 — Market Research" document with competitive landscape, build vs buy,
   market gaps, recommendation and a Carry-Forward block). Imported
